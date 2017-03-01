@@ -1,13 +1,5 @@
 # MapReduce Project
 
-Isaac Chan and Taylor Alexander Brown
-
-CS 419 Distributed Systems
-
-Oregon State University
-
-Winter 2017
-
 ## Configuration
 
 Configure Hadoop as a [single node cluster](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html) with pseudo-distributed operation.
